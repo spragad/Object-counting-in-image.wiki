@@ -1,6 +1,6 @@
 Welcome to the Object-counting-in-image wiki!
 
-This code here[here](https://github.com/spragad/Object-counting-in-image/blob/main/Pipes.py) is used to count the number of objects in a frame.
+This code [here](https://github.com/spragad/Object-counting-in-image/blob/main/Pipes.py) is used to count the number of objects in a frame.
 Here I used the same to count the number of pipes from the given [image](https://github.com/spragad/Object-counting-in-image/blob/main/Task_3.jpeg). It uses OpenCV, an image processing package in python.
 
 Steps:
